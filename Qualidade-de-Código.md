@@ -7,5 +7,9 @@ O Code Climate vai analisar o código e retornar os problemas de forma organizad
 É possível fazer a integração com o [Slack](https://slack.com/)
 
 **Links:**
+
 https://codeclimate.com
+
 http://docs.classic.codeclimate.com/article/150-glossary-gpa
+
+https://docs.codeclimate.com/docs/slack-integration
