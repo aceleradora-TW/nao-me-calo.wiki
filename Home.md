@@ -4,7 +4,7 @@ Welcome to the nao-me-calo wiki!
 
 * Banco de Dados
 * Github
-    - Waffle https://waffle.io/aceleradora-TW/nao-me-calo
+    - Waffle 
 * New Rails
 * Server
 * Teste
