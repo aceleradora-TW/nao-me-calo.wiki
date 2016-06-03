@@ -1,10 +1,10 @@
 Encontro 02.06.2016
 #2
- - Substituir "negros" por "racial"
+- Substituir "negros" por "racial"
 - Substituir "deficientes" para "pessoas com deficiência"
- - Colocar cores nos conceitos de avaliação (bom/ruim/regular...)
- - É obrigatório ter ao menos um grupo reprimido avaliado
- - Para o local de inserção da data do evento ocorrido usar campo de texto (máscara)
+- Colocar cores nos conceitos de avaliação (bom/ruim/regular...)
+- É obrigatório ter ao menos um grupo reprimido avaliado
+- Para o local de inserção da data do evento ocorrido usar campo de texto (máscara)
  
 #5
  - A data que aparece na listagem das avaliações é a data da postagem
