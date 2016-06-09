@@ -1,3 +1,27 @@
+ANOTAÇÕES DEMO - Não me Calo - 09/06/2016
+
+#4 Buscar Local
+- Caso local não tenha sido avaliado, sugerir na mensagem de erro ir para a página de avaliação via um link;
+- Label explicativa dos campos avaliar e buscar local.*
+
+#2 Avaliar Local
+- Substituir os radius button por tags com texto e cor (ruim - regular - bom - muito bom - excelente)*;
+- Retirar não avaliado; 
+- Na data da avaliação manter o preenchimento como campo de texto mas  e pode ter calendário. Usar idioma português e em dia/mês/ano; 
+-Termos de uso: checkbox com li e aceito. No termo de uso fazer link que vai para outra página.
+
+#6 Perfil do Local
+-Tirar estrela do lado da média geral.
+
+#5 Ver Listagem
+-Retirar /5;
+-Mostrar avaliação por "estrelinhas" (ver google places)*.
+
+Observações:
+- Testar também com internet explorer
+* Não são necessários para a entrega do MVP1
+
+/////////////////////////////////////////////////////////////////////////////////////////////////
 Encontro 02.06.2016
 #2
 - Substituir "negros" por "racial" -  OK
@@ -13,4 +37,3 @@ Encontro 02.06.2016
 #6
  - Quando entrar no detalhe do estabelecimento avaliado deverá aparecer as últimas 5 avaliações
 com a sua devida média (média parcial)  - ok
--------------------------------------------------------------------
