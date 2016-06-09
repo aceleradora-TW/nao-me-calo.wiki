@@ -1,19 +1,19 @@
 **ANOTAÇÕES DEMO - Não me Calo - 09/06/2016**
 
-História 4  - Buscar Local
+**História 4  - Buscar Local**
 - Caso local não tenha sido avaliado, sugerir na mensagem de erro ir para a página de avaliação via um link;
 - Label explicativa dos campos avaliar e buscar local.*
 
-História 2 - Avaliar Local
+**História 2 - Avaliar Local**
 - Substituir os radius button por tags com texto e cor (ruim - regular - bom - muito bom - excelente)*;
 - Retirar não avaliado; 
 - Na data da avaliação manter o preenchimento como campo de texto mas  e pode ter calendário. Usar idioma português e em dia/mês/ano; 
 -Termos de uso: checkbox com li e aceito. No termo de uso fazer link que vai para outra página.
 
-História 6 - Perfil do Local
+**História 6 - Perfil do Local**
 -Tirar estrela do lado da média geral.
 
-História 5 - Ver Listagem
+**História 5 - Ver Listagem**
 -Retirar /5;
 -Mostrar avaliação por "estrelinhas" (ver google places)*.
 
