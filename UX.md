@@ -10,6 +10,7 @@ http://chiefofdesign.com.br/guia-sobre-acessibilidade-parte-03/
 
 
 Sites e blogs:
+
 http://www.bengalalegal.com/
 http://arquiteturadeinformacao.com/
 http://blog.invisionapp.com/
