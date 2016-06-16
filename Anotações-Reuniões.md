@@ -23,7 +23,9 @@ Observações:
 
 /////////////////////////////////////////////////////////////////////////////////////////////////
 
+
 Encontro 02.06.2016
+
 História 2
 - Substituir "negros" por "racial" -  OK
 - Substituir "deficientes" para "pessoas com deficiência" - OK
@@ -67,5 +69,7 @@ Próximas definições junto a P.O.
 
 Link das Histórias:
 https://github.com/aceleradora-TW/nao-me-calo/issues/14
+
 https://github.com/aceleradora-TW/nao-me-calo/issues/15
+
 https://github.com/aceleradora-TW/nao-me-calo/issues/16
