@@ -38,3 +38,34 @@ História 5
 História 6
  - Quando entrar no detalhe do estabelecimento avaliado deverá aparecer as últimas 5 avaliações
 com a sua devida média (média parcial)  - ok
+/////////////////////////////////////////////////////////////////////////////////////////////////
+Encontro 16.06.2016
+Alterações solicitadas:
+
+MVP 1:
+- Na página de dicas, os links devem abrir em nova aba no navegador.
+- Na listagem da home, quando o mouse  passar em cima item da listagem, o seu fundo ficará cinza.
+- Aumentar o número de estabelecimentos mostrados na listagem de 5 para 10.
+- Tirar CEP e país da listagem.
+- No formulário de avaliação:
+    - Alterar mensagem de erro para "Campos com * são obrigatórios".
+    - Colocar *(vermelho) do lado dos termos de uso.
+ 
+MVP 2:
+ - Botão de Melhor/Pior (ranking) alterar para apenas um texto com cor.
+ - Mapa com largura igual do ranking.
+ - Mobile: mapa deverá ficar em baixo com espaçamento lateral.
+ - Alterar notas do formulário de avaliação para conceitos com cores.
+ - Aumentar o número de estabelecimentos mostrados no ranking de 5 para 10.
+ - Tirar CEP e país do ranking.
+
+
+Próximas definições junto a P.O.
+ - Texto do Melhor/Pior do ranking
+ - Definição das histórias: #15, #16 e critérios de aceitação da #14.
+ - Criar história para ADMIN do site (para aprovar relatos).
+
+Link das Histórias:
+https://github.com/aceleradora-TW/nao-me-calo/issues/14
+https://github.com/aceleradora-TW/nao-me-calo/issues/15
+https://github.com/aceleradora-TW/nao-me-calo/issues/16
