@@ -1,3 +1,19 @@
+**ANOTAÇÕES Reunião - Não me Calo - 14/07/2016**
+
+- Na página de avaliação - trocar o nome do botão 'Limpar campos' para 'Limpar campos de nota';
+- Poder compartilhar avaliação nas redes sociais mesmo não tendo relato;
+- No Admim/Detalhe Rating - Deixa visível apenas data, descrição e estabelecimento. Tirar permissão de editar qualquer informação no relato;
+- Na home/menu header - tirar link 'Mapa';
+- Na home/menu header - colocar link 'Fale conosco' por último;
+- Spike sobre tamanho de fonte e acessibilidade;
+
+**Pendências**
+- Logo;
+- Termos de uso;
+- Texto para compartilhamento;
+
+////////////////////////////////////////////////////////////////////////////////////
+
 **ANOTAÇÕES DEMO - Não me Calo - 09/06/2016**
 
 **História 4  - Buscar Local**
