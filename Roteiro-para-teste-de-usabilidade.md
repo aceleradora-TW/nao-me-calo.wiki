@@ -15,5 +15,3 @@ Agradecer a presença da pessoa e informar o que é um teste de usabilidade.
 
 7. Poderia me dizer qual o local melhor avaliado e qual o pior avaliado?
 
-OBRIGADO!
-
