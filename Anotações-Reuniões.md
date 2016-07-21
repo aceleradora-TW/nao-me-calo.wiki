@@ -1,9 +1,32 @@
+**ANOTAÇÕES Reunião - Não me Calo - 21/07/2016**
+
+- Mostrar avaliações no ranking separadas por grupo oprimido será feito mais pra frente;
+- A decisão de aumentar os botões quando aumenta-se a fonte será feita através do feedback recebido nos testes;
+- Colocar na página de avaliação uma mensagem avisando da moderação;
+- A nota aparece mesmo sem ser moderada, porém ao invés de aparecer o relato aparece a mensagem "em moderação";
+- Trocar o nome da página Dicas;
+- Verificar as cores das tags na avaliação;
+- Rever o layout da página de avaliação;
+- Rever frase e imagem de fundo;
+- Trocar o logo pelo novo;
+- LAyout das outras páginas;
+- Arrumar o site para produção com analytics;
+- Passar o login do Heroku para a PO passar para nós o controle do naomecalo.herokuapp.com;
+- Email do fale conosco vai para os emails dos admins.
+
+**Pendências**
+- Logo;
+- Imagem de fundo.
+
+////////////////////////////////////////////////////////////////////////////////////
+
 **ANOTAÇÕES Reunião - Não me Calo - 14/07/2016**
 
 - Na página de avaliação - trocar o nome do botão 'Limpar campos' para 'Limpar campos de nota';
 - Poder compartilhar avaliação nas redes sociais mesmo não tendo relato;
-- No Admim/Detalhe Rating - Deixa visível apenas data, descrição e estabelecimento. Tirar permissão de editar qualquer informação no relato;
-- Na home/menu header - tirar link 'Mapa';
+- No Admin/Detalhe Rating - Deixa visível apenas data, descrição e estabelecimento. Tirar permissão de editar qualquer informação no relato;
+- Na home/menu 
+ - tirar link 'Mapa';
 - Na home/menu header - colocar link 'Fale conosco' por último;
 - Spike sobre tamanho de fonte e acessibilidade;
 
@@ -91,3 +114,5 @@ https://github.com/aceleradora-TW/nao-me-calo/issues/14
 https://github.com/aceleradora-TW/nao-me-calo/issues/15
 
 https://github.com/aceleradora-TW/nao-me-calo/issues/16
+
+
