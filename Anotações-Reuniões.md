@@ -1,3 +1,25 @@
+**ANOTAÇÕES Reunião - Não me Calo - 03/08/2016**
+
+- Adicionar filtro por cidade na pagina do Raking;
+- Abaixo das tags de avaliação dos grupos oprimidos ter a opção de enviar um e-mail para o contato caso a pessoal não se enquadre em nenhum do grupos acima e queira solicitar a inclusão de outro grupo;
+- Modificar os botões de compartilhamento do footer para versão sem "share" e "twitter" e adicionar o texto: clique abaixo para compartilhar o site nas redes sociais;
+- Padronizar tamanho das listas;
+- Colocar o "ver mais..." no final do texto do relato e deixar ele sublinhado (link);
+- Quando o relato passar por moderação e não for aceito deverá aparecer o texto: "Esta avaliação não possui relato";
+- Substituir o texto do header pelo enviado pela PO;
+- Padronizar tamanho das listas;
+- Bandeirinhas com conceitos aprovadas;
+- Página Apoio Legal aprovada;
+- Versão mobile aprovada;
+- Arrumar quebra de linha quando texto de relato são vários caracteres sem espaço;
+
+Pendências:
+- Texto para header;
+- Termos de uso;
+- Aplicação da marca em fundo branco;
+
+////////////////////////////////////////////////////////////////////////////////////////////////
+
 **ANOTAÇÕES Reunião - Não me Calo - 21/07/2016**
 
 - Mostrar avaliações no ranking separadas por grupo oprimido será feito mais pra frente;
